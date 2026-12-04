@@ -1,5 +1,11 @@
 # Temporal uncertainty in ecological screening and prospective restoration investment
+# Temporal uncertainty in ecological screening and prospective restoration investment
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24811790.svg)](https://doi.org/10.5281/zenodo.24811790)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)
+
+**Version 1.0.0 | Research software | Python**
 **Version 1.0.0 | Research software | Python**
 
 This repository provides the analytical workflow supporting the manuscript *Temporal uncertainty in ecological screening reshapes prospective restoration investment*. It compares annual and four calendar-quarter representations of vegetation productivity across 49 African countries and traces their effects through ecological diagnosis, spatial allocation, restoration eligibility, prospective restoration costs and national investment prioritisation.
