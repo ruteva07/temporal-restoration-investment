@@ -21,3 +21,7 @@ Windows: Annual, Jan_Mar, Apr_Jun, Jul_Sep, Oct_Dec. Use the original country/ec
 The boundary layer must be the same production version because stage 08 builds the country-bounded project partition from it. Do not substitute another boundary dataset and assume equivalent results.
 
 `config/seasonal_analysis.yaml` defines input template metadata; Python uses central workspace paths and explicit production basenames. Do not set independent YAML root overrides with the master runner.
+
+## Supplementary phenology inputs
+
+The independently screened MODIS masks are described in [Phenological alignment and temporal robustness](PHENOLOGY.md). These inputs are used by `run_phenology.py`, separately from the main pipeline.

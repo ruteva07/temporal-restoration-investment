@@ -23,3 +23,7 @@ All paths above relative to the generated `outputs/` directory. Q01/Q02 metric-s
 - Stage 19 uses alphabetical deterministic tie-breaking for exact Top-N; Stage 12/13 and the rank matrix use minimum ranks for ties. Do not conflate these rank conventions.
 
 Stages 16–19 generate publication-oriented figures and analytical tables from the computed evidence.
+
+## Supplementary phenological robustness
+
+`run_phenology.py` executes the independent phenological mask comparisons and Table S1 generation using outputs from stages 04 and 08. See [Phenological alignment and temporal robustness](PHENOLOGY.md). The main 33-stage workflow remains unchanged.

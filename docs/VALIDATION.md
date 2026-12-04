@@ -33,3 +33,7 @@ National investment pressure uses prospective cost divided by the fixed national
 ## Validation scope
 
 The software archive includes selected production reference tables. The synthetic tests address implementation and execution, not accuracy of remote-sensing inputs or numerical equivalence to the manuscript. The raw-imagery generation modules are provided separately from the tested prepared-raster workflow.
+
+## Supplementary phenology workflow
+
+`tests/test_phenology.py` executes all four Python steps using artificial 250-m rasters and four independent synthetic six-band phenology masks. The test checks the five-window denominator, additional complete-case exclusion, binary-union versus three-category disagreement and the 48-row supplementary table. The Earth Engine script is supplied for generating the native-grid masks and is separate from this local synthetic execution test.

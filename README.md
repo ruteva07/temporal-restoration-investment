@@ -14,6 +14,7 @@ The workflow extends the [Reference-led STP land-productivity analysis](https://
 - Metric-specific common domains and a joint STP common domain.
 - Extent, spatial overlap, diagnostic persistence, and component-level sensitivity.
 - Land-cover stability, restoration eligibility, country-bounded patch screening, and prospective cost and national priority analyses.
+- Independent MODIS phenological alignment and selected-case convergence robustness assessment.
 
 Annual is a reference representation, not ecological ground truth. Monetary values are prospective direct project costs in 2024 USD, not realised expenditure or financial loss. Historical recovery signals do not measure documented restoration or area under restoration.
 
@@ -51,6 +52,10 @@ python run_pipeline.py
 
 Use `python run_pipeline.py --dry-run` to list the stages, `--resume` to reuse verified checkpoints, or `--through 04f` for the ecological analysis. Use `--verify` to inspect expected output products. If input files change, start a fresh run; checkpoint signatures do not hash every input raster. `--archive-existing` preserves earlier run outputs in a timestamped directory before rerunning.
 
+## Phenological robustness
+
+The supplementary analysis uses independently screened MODIS MCD12Q2 vegetation-cycle masks for four country–quarter cases. After preparing the masks and executing the main workflow, run `python run_phenology.py` to reproduce the phenological comparisons and supplementary Table S1. See [Phenological alignment and temporal robustness](docs/PHENOLOGY.md) for input preparation and interpretation.
+
 ## Repository structure
 
 | Directory or file | Purpose |
@@ -62,6 +67,8 @@ Use `python run_pipeline.py --dry-run` to list the stages, `--resume` to reuse v
 | `scripts/economic/` | Restoration eligibility, cost and national priority analyses |
 | `scripts/Visual/` | Exploratory visualisation and exact quantitative summaries |
 | `scripts/Publication/` | Publication-oriented tables and figures |
+| `phenology/` | Earth Engine screening, paired spatial comparisons and Table S1 |
+| `run_phenology.py` | Supplementary phenology analysis controller |
 | `tests/` | Synthetic input generator and computational tests |
 | `data/validation/` | Production and synthetic validation records |
 | `data/reference_outputs/` | Selected production economic tables |
@@ -73,6 +80,7 @@ Use `python run_pipeline.py --dry-run` to list the stages, `--resume` to reuse v
 - [Foundational indicator generation](docs/FOUNDATION.md)
 - [Analysis stages and interpretation](docs/PIPELINE.md)
 - [Software validation](docs/VALIDATION.md)
+- [Phenological alignment and temporal robustness](docs/PHENOLOGY.md)
 
 The archive distributes software, configurations and selected derived tables. Continental raster inputs and a complete table-only manuscript reproduction dataset are outside its scope. The prepared-raster workflow and the foundation modules have distinct input requirements.
 
