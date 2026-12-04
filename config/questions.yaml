@@ -1,0 +1,12 @@
+Q01:
+  dimension: Extent sensitivity
+  question: How does metric class extent vary across observation windows and contextual scales?
+Q02:
+  dimension: Spatial allocation
+  question: How do class retention, spatial disagreement and hidden reallocation vary across windows?
+Q03:
+  dimension: Joint STP robustness
+  question: How do observation windows affect joint degradation and historical recovery extent, location, persistence and component agreement?
+Q04:
+  dimension: Prospective restoration investment
+  question: How does temporal sensitivity propagate into restoration eligibility, prospective cost, portfolio geography and national priority?

@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "complete_to": "19",
+  "steps": [
+    {
+      "stage": "00",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "01",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "01a",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "02",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "02b",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "03",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "03b",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "04",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "04a",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "04b",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "04c",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "04d",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "04e",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "04f",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "05",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "06",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "06b",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "07",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "08",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "09",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "10",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "11",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "12",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "13",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "14",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "15A",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "15B",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "15C",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "15D",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "16",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "17",
+      "status": "REUSED",
+      "elapsed_seconds": 0
+    },
+    {
+      "stage": "18",
+      "status": "PASS",
+      "elapsed_seconds": 4.66,
+      "products": 2
+    },
+    {
+      "stage": "19",
+      "status": "PASS",
+      "elapsed_seconds": 3.14,
+      "products": 6
+    }
+  ],
+  "seconds": 8.03,
+  "primary_pmin": 1
+}

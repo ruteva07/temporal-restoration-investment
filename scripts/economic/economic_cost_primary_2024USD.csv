@@ -1,0 +1,5 @@
+lulc_code,lulc_label,primary_restoration_cost_category,primary_cost_2024_usd_per_ha,mapping_basis,primary_role
+1,Cropland,Conservation agriculture,897.07,Direct land-system/intervention mapping,Primary
+4,Tree cover,Forest management,185.26,Direct land-system/intervention mapping,Primary
+5,Shrubland,Grazing management,631.17,Rangeland-management proxy; test exclusion sensitivity,Primary with sensitivity
+6,Grassland,Grazing management,631.17,Direct grassland/pasture management mapping,Primary

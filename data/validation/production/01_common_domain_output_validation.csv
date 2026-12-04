@@ -1,0 +1,6 @@
+domain,path,readable,block_failures,zero_pixels,one_pixels,unexpected_values,expected_one_pixels,count_match
+State,outputs/common_domains/01_common_domain_state_EA250m.tif,True,0,609783550,308372836,{},308372836,True
+StateBaseline,outputs/common_domains/01_common_domain_state_baseline_EA250m.tif,True,0,610800299,307356087,{},307356087,True
+Trend,outputs/common_domains/01_common_domain_trend_EA250m.tif,True,0,609431518,308724868,{},308724868,True
+Performance,outputs/common_domains/01_common_domain_performance_EA250m.tif,True,0,443354309,474802077,{},474802077,True
+Joint,outputs/common_domains/01_common_domain_joint_EA250m.tif,True,0,611929495,306226891,{},306226891,True

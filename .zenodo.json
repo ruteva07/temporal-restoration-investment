@@ -1,0 +1,35 @@
+{
+  "title": "Temporal uncertainty in ecological screening and prospective restoration investment: analytical workflow",
+  "creators": [
+    {
+      "name": "Rutebuka, Evariste"
+    }
+  ],
+  "description": "<p>Python analytical workflow supporting the manuscript <em>Temporal uncertainty in ecological screening reshapes prospective restoration investment</em>. The software compares annual and four calendar-quarter representations of vegetation productivity across 49 African countries, using State, Trend and Performance indicators for 2001–2022. It traces temporal sensitivity through ecological extent, spatial allocation, joint diagnosis, restoration eligibility, prospective project costs and national investment prioritisation.</p><p>The repository contains modular indicator-generation algorithms, three-year State consensus classification, ecological and economic analysis scripts, publication-oriented visualisation, centralised configuration, input and output validation, synthetic tests and selected production reference tables. The main analytical workflow operates on prepared spatial raster inputs. Continental-scale source raster datasets are obtained separately.</p><p>Prospective monetary estimates describe scenario-based direct restoration project costs in 2024 USD, not realised expenditure, financial losses or observed restoration outcomes. The MIT licence applies to the original software and documentation; source data and external dependencies retain their applicable terms.</p>",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "language": "eng",
+  "license": "mit",
+  "keywords": [
+    "Ecosystem condition",
+    "Land degradation",
+    "State Trend Performance",
+    "NDVI",
+    "Temporal uncertainty",
+    "Remote sensing",
+    "Spatial reallocation",
+    "Ecosystem restoration",
+    "Restoration investment",
+    "Restoration finance",
+    "Sustainability reporting",
+    "Africa",
+    "Reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22872704",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ]
+}

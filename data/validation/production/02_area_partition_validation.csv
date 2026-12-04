@@ -1,0 +1,16 @@
+metric,window,common_domain_pixels,counted_class_pixels,difference,unexpected_values,partition_pass
+State,Annual,308372836,308372836,0,{},True
+State,Jan_Mar,308372836,308372836,0,{},True
+State,Apr_Jun,308372836,308372836,0,{},True
+State,Jul_Sep,308372836,308372836,0,{},True
+State,Oct_Dec,308372836,308372836,0,{},True
+Trend,Annual,308724868,308724868,0,{},True
+Trend,Jan_Mar,308724868,308724868,0,{},True
+Trend,Apr_Jun,308724868,308724868,0,{},True
+Trend,Jul_Sep,308724868,308724868,0,{},True
+Trend,Oct_Dec,308724868,308724868,0,{},True
+Performance,Annual,474802077,474802077,0,{},True
+Performance,Jan_Mar,474802077,474802077,0,{},True
+Performance,Apr_Jun,474802077,474802077,0,{},True
+Performance,Jul_Sep,474802077,474802077,0,{},True
+Performance,Oct_Dec,474802077,474802077,0,{},True

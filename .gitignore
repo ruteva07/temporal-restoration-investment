@@ -1,0 +1,9 @@
+workspace/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

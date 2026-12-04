@@ -1,0 +1,73 @@
+project:
+  name: "Seasonal Robustness of Land-Productivity Evidence Across Africa"
+  input_root: null  # resolved from STP_WORKSPACE by Python defaults
+  project_root: null  # resolved from STP_WORKSPACE by Python defaults
+  analysis_year: 2022
+  trend_period: "2001_2022"
+
+windows: [Annual, Jan_Mar, Apr_Jun, Jul_Sep, Oct_Dec]
+
+metrics:
+  State:
+    primary:
+      template: "Codes/Africa/STATE_3year_Consensus/{window}/State3yr_Recent_2020_2022_ecological_parametric_{window}_EA250m.tif"
+      categorical: true
+    historical_baseline:
+      template: "Codes/Africa/STATE_3year_Consensus/{window}/State3yr_Baseline_2001_2003_ecological_parametric_{window}_EA250m.tif"
+      categorical: true
+  Trend:
+    primary:
+      template: "TREND/{window}/TrendNDVI_Trend_2001_2022_TrendDirection3Class_PMKNW_{window}_EA250m.tif"
+      categorical: true
+    slope:
+      template: "TREND/{window}/TrendNDVI_Trend_2001_2022_NDVI_slope_per_year_{window}_EA250m.tif"
+      categorical: false
+    valid_n:
+      template: "TREND/{window}/TrendNDVI_Trend_2001_2022_NDVI_valid_n_{window}_EA250m.tif"
+      categorical: false
+    degr_potential:
+      template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrPotential_{window}_EA250m.tif"
+      categorical: true
+    negative_funnel:
+      DegrP: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrP_neg_{window}_EA250m.tif"}
+      DegrMK: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrMK_neg_{window}_EA250m.tif"}
+      DegrNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrNW_neg_{window}_EA250m.tif"}
+      DegrPMK: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrPMK_neg_{window}_EA250m.tif"}
+      DegrPNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrPNW_neg_{window}_EA250m.tif"}
+      DegrMKNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrMKNW_neg_{window}_EA250m.tif"}
+      DegrPMKNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_DegrPMKNW_neg_{window}_EA250m.tif"}
+    positive_funnel:
+      ImproveP: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_ImproveP_pos_{window}_EA250m.tif"}
+      ImproveMK: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_ImproveMK_pos_{window}_EA250m.tif"}
+      ImproveNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_ImproveNW_pos_{window}_EA250m.tif"}
+      ImprovePMK: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_ImprovePMK_pos_{window}_EA250m.tif"}
+      ImprovePNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_ImprovePNW_pos_{window}_EA250m.tif"}
+      ImproveMKNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_ImproveMKNW_pos_{window}_EA250m.tif"}
+      ImprovePMKNW: {template: "TREND/{window}/TrendNDVI_Trend_2001_2022_ImprovePMKNW_pos_{window}_EA250m.tif"}
+  Performance:
+    primary:
+      template: "PEFORM/{window}/PerfNDVI_Performance_2022_vs_Baseline_Performance_class_5bin_{window}_EA250m.tif"
+      categorical: true
+    percent_change:
+      template: "PEFORM/{window}/PerfNDVI_Performance_2022_vs_Baseline_NDVI_percent_change_{window}_EA250m.tif"
+      categorical: false
+    delta:
+      template: "PEFORM/{window}/PerfNDVI_Performance_2022_vs_Baseline_NDVI_delta_{window}_EA250m.tif"
+      categorical: false
+    valid_count:
+      template: "PEFORM/{window}/PerfNDVI_Performance_2022_vs_Baseline_NDVI_valid_count_{window}_EA250m.tif"
+      categorical: false
+
+context:
+  lulc_2022: "MajorLULC/LULC_major_reporting_2022_EA250m.tif"
+  country_id: "MajorLULC/Country_ID_EA250m.tif"
+  ecoregion_id: "MajorLULC/Ecoregion_ID_EA250m.tif"
+  country_boundaries: "Africa_49States_Undisputed.gpkg"
+
+analysis:
+  reference_raster: {metric: State, product: primary, window: Annual}
+  trend_slope_thresholds:
+    potential_decline_max: -0.0002
+    potential_improvement_min: 0.0002
+  lulc_is_seasonal: false
+  require_exact_grid_match: true

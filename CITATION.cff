@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release and the underlying STP method."
+title: "Temporal uncertainty in ecological screening and prospective restoration investment: analytical workflow"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Rutebuka
+    given-names: Evariste
+license: MIT
+references:
+  - type: software
+    title: "Reference-led STP land-productivity analysis"
+    doi: 10.5281/zenodo.22872704
