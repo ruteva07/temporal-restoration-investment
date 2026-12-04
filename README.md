@@ -1,6 +1,4 @@
 # Temporal uncertainty in ecological screening and prospective restoration investment
-# Temporal uncertainty in ecological screening and prospective restoration investment
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24811790.svg)](https://doi.org/10.5281/zenodo.24811790)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)
